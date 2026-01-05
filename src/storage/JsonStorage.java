@@ -1,5 +1,6 @@
 package storage;
 
+import java.time.LocalDate;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.reflect.TypeToken;
@@ -20,7 +21,11 @@ public class JsonStorage {
     private List<JournalRecord> records;
 
     public JsonStorage() {
-        gson = new GsonBuilder().setPrettyPrinting().create();
+        gson = new GsonBuilder()
+                .registerTypeAdapter(LocalDate.class, new LocalDateAdapter())
+                .setPrettyPrinting()
+                .create();
+
         records = loadFromFile();
     }
 

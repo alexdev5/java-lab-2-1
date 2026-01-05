@@ -1,0 +1,13 @@
+[
+  {
+    "lastName": "Каракай",
+    "firstName": "Олександр",
+    "birthDate": "1991-01-01",
+    "phone": "0990909099",
+    "address": {
+      "street": "Центральна",
+      "house": "24",
+      "apartment": "24"
+    }
+  }
+]
